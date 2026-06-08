@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte, Futuro Sustentável</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4fdf4;
+color:#333;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:4rem;
+animation:fade 2s;
+}
+
+header p{
+font-size:1.3rem;
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 30px;
+background:#2e7d32;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#1b5e20;
+}
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+color:#2e7d32;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.contadores{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+text-align:center;
+}
+
+.numero{
+font-size:3rem;
+font-weight:bold;
+color:#2e7d32;
+}
+
+.quiz{
+background:white;
+padding:30px;
+border-radius:15px;
+max-width:700px;
+margin:auto;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.quiz button{
+padding:12px 25px;
+margin-top:15px;
+background:#2e7d32;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h1>🌱 Agro Forte, Futuro Sustentável</h1>
+<p>Produzir mais, preservando o planeta para as próximas gerações.</p>
+<a href="#sobre" class="btn">Explorar</a>
+</div>
+</header>
+
+<section id="sobre">
+
+<h2 class="titulo">O Equilíbrio entre Produção e Meio Ambiente</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌾 Agricultura Sustentável</h3>
+<p>Produção eficiente com conservação dos recursos naturais.</p>
+</div>
+
+<div class="card">
+<h3>💧 Uso Inteligente da Água</h3>
+<p>Sistemas modernos reduzem desperdícios e aumentam a produtividade.</p>
+</div>
+
+<div class="card">
+<h3>🌳 Preservação Ambiental</h3>
+<p>Proteção das florestas e da biodiversidade.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Impacto do Agro Sustentável</h2>
+
+<div class="contadores">
+
+<div>
+<div class="numero" data-numero="90">0</div>
+<p>% de eficiência hídrica</p>
+</div>
+
+<div>
+<div class="numero" data-numero="75">0</div>
+<p>% de redução de desperdício</p>
+</div>
+
+<div>
+<div class="numero" data-numero="100">0</div>
+<p>% compromisso com o futuro</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Galeria</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+
+<img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Quiz Sustentável</h2>
+
+<div class="quiz">
+
+<h3>
+Qual prática contribui para uma agricultura mais sustentável?
+</h3>
+
+<button onclick="respostaCorreta()">
+Rotação de culturas
+</button>
+
+<button onclick="respostaErrada()">
+Desmatamento excessivo
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Fontes das Imagens</h2>
+
+<p>
+Imagem 1: Unsplash - Agricultura Sustentável
+</p>
+
+<p>
+Imagem 2: Unsplash - Plantação Moderna
+</p>
+
+<p>
+Imagem 3: Unsplash - Energia Renovável
+</p>
+
+</section>
+
+<footer>
+
+<h3>Agro Forte, Futuro Sustentável 🌎</h3>
+
+<p>
+Produção e preservação caminhando juntas.
+</p>
+
+</footer>
+
+<script>
+
+function respostaCorreta(){
+document.getElementById("resultado").innerHTML =
+"✅ Correto! A rotação de culturas ajuda a preservar o solo.";
+}
+
+function respostaErrada(){
+document.getElementById("resultado").innerHTML =
+"❌ Não! O desmatamento excessivo prejudica o meio ambiente.";
+}
+
+const numeros=document.querySelectorAll(".numero");
+
+numeros.forEach(numero=>{
+
+let inicio=0;
+
+const fim=numero.getAttribute("data-numero");
+
+const contador=setInterval(()=>{
+
+inicio++;
+
+numero.textContent=inicio;
+
+if(inicio==fim){
+clearInterval(contador);
+}
+
+},20);
+
+});
+
+</script>
+
+</body>
+</html>
